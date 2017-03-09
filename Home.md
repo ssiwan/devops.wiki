@@ -1,7 +1,18 @@
 # **Git Notes**
-* Git clone git@github.com:vinsjlajflaj
+* git clone git@github.com:vinsjlajflaj
 * git init starts repository
 * git status
 * git commit -m "yr comment" file
   (before you push global name has to be defined)
+
+
+*git add add . (adds everything eg:2.yml)
+*git commit -a "all updates" 
+
+*git add 2.yml (adds new file eg:2.yml)
+*git commit -m "committed 2.yml" 2.yml 
+then 
+*git push (to push to git)
+
+
 

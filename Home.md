@@ -14,9 +14,10 @@
 then 
 * git push (to push to git)
 
-git checkout -b branch_test (create new branch)
-git push origin vinod
-
+* git checkout -b branch_test (create new branch)
+* git push origin branch_test
+(to merge any branch first checkout the main branch(master branch"git checkout master"),then do "git merge branch_test")
+* 
 
 
 

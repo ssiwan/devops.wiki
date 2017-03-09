@@ -14,5 +14,9 @@
 then 
 * git push (to push to git)
 
+git checkout -b branch_test (create new branch)
+git push origin vinod
+
+
 
 

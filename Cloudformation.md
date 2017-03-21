@@ -14,7 +14,7 @@ fn::findInMap: ["VpcConfig", "VPC", "CIDR"] (This function will go to mapping an
 **Steps:**
 * Create VPC
 * Create Subnets (Public, Private)
-* Create IGW (because we attached route table to IGW)
+* Create IGW (because we attach route table to IGW)
 * Attach the IGW to VPC
 * Create Route table (Public and Private: One is attached to the IGW the other is to the NAT gateway)
   Note: After creating route tables, we go to routes and add internet gateway 0.0.0.0 ip and then we click on the subnet  associations tab to select the subnet that is associated.

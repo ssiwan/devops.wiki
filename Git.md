@@ -1,4 +1,4 @@
-****Git****
+# ****Git****
 * git clone git@github.com:vinsjlajflaj
 * git init starts repository
 * git status

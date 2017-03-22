@@ -11,7 +11,7 @@ fn::findInMap: ["VpcConfig", "VPC", "CIDR"] (This function will go to mapping an
 - Preferred to use change set for the current stack as this will show the changes done.
 - Only one internet gateway can be attached to 1 VPC
 
-**Steps:**
+**Steps - Infrastructure:**
 * Create VPC
 * Create Subnets (Public, Private)
 * Create IGW (because we attach route table to IGW)

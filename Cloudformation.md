@@ -36,7 +36,9 @@ fn::findInMap: ["VpcConfig", "VPC", "CIDR"] (This function will go to mapping an
                         "RoutetableId": {"Ref": "RoutePvt"}
 
 
-
+Instance Stack
+Mappings: VpcId, subnetid, ImageId,Keypair
+In Resources: you can specify or allocate mappings. eg:{"Fn::FindInmap":["InstanceConfig", "Keypair", "Value"]}
 
 
   

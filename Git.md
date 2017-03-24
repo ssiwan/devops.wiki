@@ -1,7 +1,7 @@
 # ****Git****
 * git clone git@github.com:vinsjlajflaj
 * git init starts repository
-* git status
+* git status (Shows uncommitted files)
 * git commit -m "yr comment" file (before you push global name has to be defined)
 * git add add . (adds everything eg:2.yml)
 * git commit -a "all updates"

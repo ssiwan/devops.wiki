@@ -5,6 +5,7 @@ tar -xzvf sav-linux-free-9.tgz
 Y (accept license)
 /opt/sophos-av
 Y (on-access scanning)
+Sophos to autoupdate
 
 
 

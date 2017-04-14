@@ -23,23 +23,23 @@ savscan /
 
 ./sophos-av/./install.sh --acceptlicense --instdir=/opt/sophos-av --enableOnAccess=true --sophos --update-type=s --update-source-username=FAVL85O4BRAY1 --update-source-password=9ufj7pd6zd1 --AllDistros=0 --Source=sophos: --automatic --enableOnBoot=True
 
-grep -rnw  -e "FAVL85O4BRAY1"  9ufj7pd6zd1
-/opt/sophos-av/etc/savd.cfg
-/opt/sophos-av/bin/savdstatus
-/opt/sophos-av/uninstall.sh
-/etc/init.d/sav-protect restart
-/opt/sophos-av/bin/savconfig query EnableOnStart
+* grep -rnw  -e "FAVL85O4BRAY1"  9ufj7pd6zd1
+* /opt/sophos-av/etc/savd.cfg
+* /opt/sophos-av/bin/savdstatus
+* /opt/sophos-av/uninstall.sh
+* /etc/init.d/sav-protect restart
+* /opt/sophos-av/bin/savconfig query EnableOnStart
 
- Erasing    : gcc-4.8.3-3.20.amzn1.noarch                                                                                                                                                             1/1 
-  Verifying  : gcc-4.8.3-3.20.amzn1.noarch                                                                                                                                                             1/1 
+ 1. Erasing    : gcc-4.8.3-3.20.amzn1.noarch                                                                                                                                                             1/1 
+  1. Verifying  : gcc-4.8.3-3.20.amzn1.noarch                                                                                                                                                             1/1 
 
-Removed:
-  gcc.noarch 0:4.8.3-3.20.amzn1   
-gcc48-4.8.3-9.111.amzn1
-gcc48   
+1.  Removed:
+  * gcc.noarch 0:4.8.3-3.20.amzn1   
+  * gcc48-4.8.3-9.111.amzn1
+  * gcc48   
 
 
--  name: package sophos
+*   name: package sophos
    unarchive:
       src: https://s3-us-west-1.amazonaws.com/files.cwds.io/tools/sophos-av/sav-linux-free-9.tgz
       dest: /tmp/

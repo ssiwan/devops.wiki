@@ -39,7 +39,7 @@ savscan /
   * gcc48   
 
 
-*   name: package sophos
+- name: package sophos
    unarchive:
       src: https://s3-us-west-1.amazonaws.com/files.cwds.io/tools/sophos-av/sav-linux-free-9.tgz
       dest: /tmp/
@@ -71,7 +71,7 @@ savscan /
 
 - name: restart sophos
   shell: >
-     /etc/init.d/sav-protect restart
+     /etc/initcd.d/sav-protect restart
 
 
 - name: Enable on start

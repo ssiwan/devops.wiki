@@ -83,4 +83,5 @@ savscan /
      /etc/init.d/sav-protect restart
 
 
+ansible-playbook -i inventories/cocina-trn01/hosts.yml deploy-sophos.yml --vault-password-file ~/.ssh/vault.txt -vvv
 

@@ -17,4 +17,12 @@ Note: Generate a key pair and copy the public key to Setting|ssh and gpg keys|
 
 Create branch
 git checkout -b branchtest
+
+# Dealing with changes after clone by team member:
+If someone pushed new commits between your last git fetch and git push. In this case you need to repeat your steps and rebase my_feature_branch one more time.
+
+git fetch
+git rebase origin/cocina-training
+git push origin cocina-training
+
  

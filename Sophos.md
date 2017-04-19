@@ -85,3 +85,4 @@ savscan /
 
 ansible-playbook -i inventories/cocina-trn01/hosts.yml deploy-sophos.yml --vault-password-file ~/.ssh/vault.txt -vvv
 
+The log file is stored here: - /opt/sophos-av/log/savd.log

@@ -1,7 +1,7 @@
-echo "license_key: <> " | sudo tee -a /etc/newrelic-infra.yml
-printf "[newrelic-infra]\nname=New Relic Infrastructure\nbaseurl=http://download.newrelic.com/infrastructure_agent/linux/yum/el/6/x86_64\nenable=1\ngpgcheck=0" | sudo tee -a /etc/yum.repos.d/newrelic-infra.repo
-yum -q makecache -y --disablerepo='*' --enablerepo='newrelic-infra'
-sudo yum install newrelic-infra -y
+* echo "license_key: <> " | sudo tee -a /etc/newrelic-infra.yml
+* printf "[newrelic-infra]\nname=New Relic * Infrastructure\nbaseurl=http://download.newrelic.com/infrastructure_agent/linux/yum/el/6/x86_64\nenable=1\ngpgcheck=0" | sudo tee -a /etc/yum.repos.d/newrelic-infra.repo
+* yum -q makecache -y --disablerepo='*' --enablerepo='newrelic-infra'
+* sudo yum install newrelic-infra -y
 
 
 1.  connect your Amazon account to Infrastructure:

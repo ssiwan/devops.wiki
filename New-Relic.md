@@ -5,6 +5,9 @@
 
 * To Uninstall infrasture  
 sudo yum remove newrelic-infra
+* To check status
+sudo initctl <start|stop|restart|status> newrelic-infra
+
 
 1.  connect your Amazon account to Infrastructure:
 From infrastructure.newrelic.com  , select **Integrations**.

@@ -3,6 +3,8 @@
 * yum -q makecache -y --disablerepo='*' --enablerepo='newrelic-infra'
 * sudo yum install newrelic-infra -y
 
+* To Uninstall infrasture  
+sudo yum remove newrelic-infra
 
 1.  connect your Amazon account to Infrastructure:
 From infrastructure.newrelic.com  , select **Integrations**.

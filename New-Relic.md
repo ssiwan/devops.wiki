@@ -19,3 +19,7 @@ Follow the instructions in the Infrastructure Integrations UI to create a role i
 1. On the Account name and ARN page, add a name for the AWS account, as well as the same ARN used while creating a role in the previous step. If you are connecting multiple AWS accounts to New Relic, choose an account name that is easy to differentiate from your other accounts. Select Next.
 1. On the Configure monitoring page, select the Amazon Web Services to be monitored with New Relic Infrastructure Integrations.
 1. Select Save.
+
+
+## Integrate Iam with newrelic
+https://docs.newrelic.com/docs/infrastructure/infrastructure-integrations/getting-started/connect-aws-integrations-infrastructure

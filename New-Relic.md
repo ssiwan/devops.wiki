@@ -23,3 +23,6 @@ Follow the instructions in the Infrastructure Integrations UI to create a role i
 
 ## Integrate Iam with newrelic
 https://docs.newrelic.com/docs/infrastructure/infrastructure-integrations/getting-started/connect-aws-integrations-infrastructure
+
+
+wget http://download.newrelic.com/infrastructure_agent/linux/yum/el/6/x86_64/newrelic-infra-1.0.682-1.x86_64.rpm

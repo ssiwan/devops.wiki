@@ -12,3 +12,8 @@ and many other actions.
 * TightVNC Viewer 
 GNU General Public License version 2 (often abbreviated as GNU GPL). This is the default licensing option. It's completely free but it does not allow integration with closed-source products. Read the complete text of the license here (opens in a new window).
 
+* 7-zip
+
+* Windows implementation of docker.
+
+

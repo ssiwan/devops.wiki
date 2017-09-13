@@ -3,11 +3,11 @@ There is an easier way to get the exact version .NET version installed on your m
 
 Open the command prompt (i.e Windows + R → type "cmd").
 Type the following command, all on one line:
-reg query "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP"
+_* reg query "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP"_
 (This will list all the .NET versions.)
 If you want to check the latest .NET 4 version.
 Type following instruction, on a single line:
-reg query "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\full" /v version
+_* reg query "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\full" /v version_
 
 ## **How to: Enable Windows PowerShell**
 

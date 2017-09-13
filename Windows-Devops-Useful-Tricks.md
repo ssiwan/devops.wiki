@@ -25,3 +25,8 @@ Select the Windows PowerShell check box, and then click Next.
 On the Confirm Installation Selections page, click Install.
 Click Close after the installation has completed.
 Close Server Manager.
+
+
+**Get-executionpolicy**
+- The Get-ExecutionPolicy cmdlet gets the execution policies for the current session.
+The execution policy is determined by execution policies that you set by using Set-ExecutionPolicy and the Group Policy settings for the Windows PowerShell execution policy. The default value is Restricted.

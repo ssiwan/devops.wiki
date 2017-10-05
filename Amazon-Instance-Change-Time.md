@@ -38,3 +38,5 @@ Copy
 [ec2-user ~]$ sudo reboot
 
 
+http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/set-time.html
+

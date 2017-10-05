@@ -55,7 +55,7 @@ You only need to use the -f the first time after you've rebased.
 
 
 
-**Keeping forked repo up-to-date**
+### **Keeping forked repo up-to-date**
 1. Clone your fork:
 
 git clone git@github.com:YOUR-USERNAME/YOUR-FORKED-REPO.git

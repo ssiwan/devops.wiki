@@ -1,4 +1,5 @@
-Changing the Time Zone
+**Changing the Time Zone**
+
 
 Amazon Linux instances are set to the UTC (Coordinated Universal Time) time zone by default, but you may wish to change the time on an instance to the local time or to another time zone in your network.
 
@@ -35,3 +36,5 @@ Reboot the system to pick up the new time zone information in all services and a
 
 Copy
 [ec2-user ~]$ sudo reboot
+
+

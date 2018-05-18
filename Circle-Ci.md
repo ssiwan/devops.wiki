@@ -26,13 +26,13 @@ jobs:
       - run:
           name: Build application Docker image
           command: |
-            docker build -t 573936959289.dkr.ecr.us-west-1.amazonaws.com/stateofca/dmv-vtr-service:latest -t 573936959289.dkr.ecr.us-west-1.amazonaws.com/stateofca/dmv-vtr-service:commit-${CIRCLE_SHA1} .
+            docker build -t 59289.dkr.ecr.us-west-1.amazonaws.com/stateofca/dmv-vtr-service:latest -t 573936.dkr.ecr.us-west-1.amazonaws.com/stateofca/dmv-vtr-service:commit-${CIRCLE_SHA1} .
       - deploy:
           name: Push application Docker image
           command: |
             if [ "${CIRCLE_BRANCH}" == "master" ]; then
               login="$(aws ecr get-login --region us-west-1)"
               ${login}  
-              docker push 573936959289.dkr.ecr.us-west-1.amazonaws.com/stateofca/dmv-vtr-service:latest
-              docker push 573936959289.dkr.ecr.us-west-1.amazonaws.com/stateofca/dmv-vtr-service:commit-${CIRCLE_SHA1}
+              docker push 595989.dkr.ecr.us-west-1.amazonaws.com/stateofca/dmv-vtr-service:latest
+              docker push 959289.dkr.ecr.us-west-1.amazonaws.com/stateofca/dmv-vtr-service:commit-${CIRCLE_SHA1}
             fi

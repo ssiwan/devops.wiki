@@ -1,4 +1,6 @@
-  <rewrite>
+ ##
+
+ <rewrite>
     <rules>
       <rule name="SecureRedirect" stopProcessing="true">
         <match url="^(.*)$" />

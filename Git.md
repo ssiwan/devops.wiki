@@ -92,3 +92,11 @@ If you've rebased your branch onto upstream/master you may need to force the pus
 
 **git push -f origin master**
 You only need to use the -f the first time after you've rebased.
+
+
+
+**Gage
+git remote -v
+git remote remove origin
+git add git remote add origin git@github.com:CA-CODE-Works/odiopenshift.git
+

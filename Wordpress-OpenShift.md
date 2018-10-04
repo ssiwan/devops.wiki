@@ -1,3 +1,5 @@
+
+## Limits Reminder
 1. Git clone https://github.com/CA-CODE-Works/odiwordpressquickstart.git
 
 2. oc apply -f templates/classic-cagov.yaml

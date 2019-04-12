@@ -1,0 +1,12 @@
+### ssi: Server Side Includes
+# Arguments:
+#   none)
+# Return: configure SSI
+ssi() { local file=/etc/nginx/conf.d/default.conf
+    sed -n '/location \/ /,/^    }/p' $file | grep -q ssi ||
+        sed -i '/location \/ /,/^    }/ { /^    }/i\
+\
+        ssi on;
+        }' $file
+}
+==
